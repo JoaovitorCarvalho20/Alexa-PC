@@ -12,6 +12,7 @@
       "types": []
     },
     "dialog": {
+      "delegationStrategy": "ALWAYS",
       "intents": [
         {"name": "DesligarIntent", "confirmationRequired": true,
          "prompts": {"confirmation": "Confirm.Intent.Desligar"}}
