@@ -1,0 +1,25 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "meu computador",
+      "intents": [
+        {"name": "AMAZON.CancelIntent", "samples": []},
+        {"name": "AMAZON.StopIntent", "samples": []},
+        {"name": "AMAZON.HelpIntent", "samples": []},
+        {"name": "LigarIntent", "samples": ["ligar", "liga", "ligar o computador", "liga o pc", "acordar o computador"]},
+        {"name": "DesligarIntent", "samples": ["desligar", "desliga", "desligar o computador", "desliga o pc"]}
+      ],
+      "types": []
+    },
+    "dialog": {
+      "intents": [
+        {"name": "DesligarIntent", "confirmationRequired": true,
+         "prompts": {"confirmation": "Confirm.Intent.Desligar"}}
+      ]
+    },
+    "prompts": [
+      {"id": "Confirm.Intent.Desligar",
+       "variations": [{"type": "PlainText", "value": "Tem certeza que quer desligar o computador?"}]}
+    ]
+  }
+}

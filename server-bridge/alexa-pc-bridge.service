@@ -1,0 +1,12 @@
+[Unit]
+Description=Alexa PC bridge
+After=network-online.target
+
+[Service]
+EnvironmentFile=/etc/alexa-pc-bridge.env
+ExecStart=/usr/bin/python3 /opt/alexa-pc/bridge.py
+Restart=always
+DynamicUser=yes
+
+[Install]
+WantedBy=multi-user.target

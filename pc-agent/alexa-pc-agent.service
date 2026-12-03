@@ -1,0 +1,13 @@
+[Unit]
+Description=Alexa PC power agent
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=@DIR@/.env
+ExecStart=/usr/bin/python3 @DIR@/agent.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
