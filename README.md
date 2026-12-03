@@ -118,4 +118,4 @@ Em vez do endpoint HTTPS direto, você pode usar um Lambda Python 3.12 (sem depe
 
 ## Licença
 
-Escolha uma licença antes de publicar (sugestão: MIT).
+[MIT](LICENSE)
